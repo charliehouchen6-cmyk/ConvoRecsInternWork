@@ -1,0 +1,4 @@
+period,model,prompt_id,round,target,metric,value,reason
+baseline,Example Provider / Model A v2,P1,1,arbiter,mention,yes,SYNTHETIC adjudication: product identity confirmed in fixture.
+rerun,Example Provider / Model A v2,P1,1,arbiter,mention,yes,SYNTHETIC adjudication: product identity confirmed in fixture.
+baseline,Example Model B,P3,3,arbiter,mention,no,"SYNTHETIC adjudication: complete fixture uses the legal word, with no product reference."

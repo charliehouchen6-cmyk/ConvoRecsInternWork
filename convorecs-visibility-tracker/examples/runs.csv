@@ -1,0 +1,19 @@
+period,model,prompt_id,round,category,prompt_text,run_at,status,answer_text,text_coverage,link_coverage,evidence_ref,settings_notes
+baseline,Example Provider / Model A v2,P1,1,discovery,"Synthetic prompt, P1
+Use first-turn evidence.",2026-11-10T12:00:00Z,completed,ConvoRecs and Arbiter can help.,complete,complete,synthetic://baseline/Example Provider / Model A v2/P1/1,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.
+baseline,Example Provider / Model A v2,P1,7,discovery,"Synthetic prompt, P1
+Use first-turn evidence.",2026-11-10T12:00:00Z,completed,Try another service.,complete,complete,synthetic://baseline/Example Provider / Model A v2/P1/7,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.
+baseline,Example Provider / Model A v2,P2,2,career_fit,"Synthetic prompt, P2
+Use first-turn evidence.",2026-11-10T12:00:00Z,completed,Convo Recs is visible in this captured portion.,partial,partial,synthetic://baseline/Example Provider / Model A v2/P2/2,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.
+baseline,Example Model B,P3,3,discovery,"Synthetic prompt, P3
+Use first-turn evidence.",2026-11-10T12:00:00Z,completed,The arbiter ruled on a dispute.,complete,complete,synthetic://baseline/Example Model B/P3/3,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.
+baseline,Example Model B,P4,9,comparison,"Synthetic prompt, P4
+Use first-turn evidence.",2026-11-10T12:00:00Z,failed,,unknown,unknown,,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.
+rerun,Example Provider / Model A v2,P1,1,discovery,"Synthetic prompt, P1
+Use first-turn evidence.",2026-11-27T15:00:00Z,completed,ConvoRecs and Arbiter are named.,complete,complete,synthetic://rerun/Example Provider / Model A v2/P1/1,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.
+rerun,Example Provider / Model A v2,P1,7,discovery,"Synthetic prompt, P1
+Use first-turn evidence.",2026-11-27T14:59:59Z,completed,Visit the service.,complete,complete,synthetic://rerun/Example Provider / Model A v2/P1/7,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.
+rerun,Example Provider / Model A v2,P2,2,career_fit,Changed synthetic prompt.,2026-11-27T15:00:00Z,completed,ConvoRecs is named.,complete,complete,synthetic://rerun/Example Provider / Model A v2/P2/2,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.
+rerun,Example Model B,P3,3,discovery,"Synthetic prompt, P3
+Use first-turn evidence.",,completed,No products are named.,complete,complete,synthetic://rerun/Example Model B/P3/3,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.
+rerun,Example Sparse C,P5,11,new_category,,2026-11-27T15:00:00Z,completed,Try ConvoRecs.,complete,partial,synthetic://rerun/Example Sparse C/P5/11,SYNTHETIC fixture; fresh chat; memory off; search mode fixed.

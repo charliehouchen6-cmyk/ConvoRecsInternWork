@@ -1,0 +1,3 @@
+fix_id,affected_url,description,status,go_live_at,evidence_ref
+synthetic-fix-1,https://convorecs.ai/,SYNTHETIC production deployment fixture,live,2026-11-19T10:00:00-05:00,synthetic://deployment/1
+synthetic-fix-2,https://arbiter.convorecs.ai/,SYNTHETIC later deployment fixture,live,2026-11-20T15:00:00Z,synthetic://deployment/2

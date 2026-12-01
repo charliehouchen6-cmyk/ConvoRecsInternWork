@@ -1,0 +1,9 @@
+period,model,prompt_id,round,url,kind
+baseline,Example Provider / Model A v2,P1,1,https://convorecs.ai/page,source
+baseline,Example Provider / Model A v2,P1,1,https://arbiter.convorecs.ai/,action
+baseline,Example Provider / Model A v2,P2,2,https://WWW.CONVORECS.AI./,unclassified
+baseline,Example Model B,P3,3,https://example.org/arbiter,source
+rerun,Example Provider / Model A v2,P1,1,https://convorecs.ai/page,source
+rerun,Example Provider / Model A v2,P1,1,https://arbiter.convorecs.ai/,source
+rerun,Example Provider / Model A v2,P1,7,https://convorecs.ai/,source
+baseline,Example Provider / Model A v2,P1,1,https://convorecs.ai/page,source

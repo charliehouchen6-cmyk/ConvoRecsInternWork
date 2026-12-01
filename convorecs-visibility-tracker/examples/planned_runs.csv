@@ -1,0 +1,12 @@
+period,model,prompt_id,round,category
+baseline,Example Provider / Model A v2,P1,1,discovery
+baseline,Example Provider / Model A v2,P1,7,discovery
+baseline,Example Provider / Model A v2,P2,2,career_fit
+baseline,Example Model B,P3,3,discovery
+baseline,Example Model B,P4,9,comparison
+rerun,Example Provider / Model A v2,P1,1,discovery
+rerun,Example Provider / Model A v2,P1,7,discovery
+rerun,Example Provider / Model A v2,P2,2,career_fit
+rerun,Example Model B,P3,3,discovery
+rerun,Example Sparse C,P5,11,new_category
+rerun,Example Planned Only,P6,42,planned_only
