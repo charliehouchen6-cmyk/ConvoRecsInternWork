@@ -1,6 +1,6 @@
 {
   "panel_id": "convorecs-arbiter-v1",
-  "rules_version": "1",
+  "rules_version": "2",
   "official_hosts": {
     "convorecs": ["convorecs.ai", "www.convorecs.ai"],
     "arbiter": ["arbiter.convorecs.ai"]

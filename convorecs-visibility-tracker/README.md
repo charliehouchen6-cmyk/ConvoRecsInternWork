@@ -100,18 +100,22 @@ The source workbook is `Week 1 Log.xlsx`. Use the ChatGPT, Perplexity, Gemini an
 
 For each populated cell, use the tab as model and B, C or D as round 1, 2 or 3. Preserve the workbook cell, question label, summary and source locator in the private provenance file. Open the matching original capture to score the response. Future workbooks can use a different layout if they map to the same CSV headers.
 
+Under baseline rules version 2, each written HTTP(S) URL or hyperlink in the matching saved document tab counts as a `source` for that run. This includes link lists and follow-up text below a screenshot. A URL or source chip in the screenshot is optional. These citation scores measure sources documented for the run. Link coverage can remain partial when the evidence does not establish absence.
+
+The private historical preparation script, `python3 data/prepare_baseline.py`, extracts and deduplicates written URLs and hyperlink destinations per run. It writes the counted URLs and their tab references to `data/provenance.csv` and records the URLs as sources in `data/links.csv`. Run it before the baseline command when rebuilding the historical inputs. The script preserves an existing fix log.
+
 All 72 cells represent completed runs, 18 per model. Original screenshots were available for 64 runs across 23 linked documents. Eight ChatGPT runs had summaries only. In the private CSV, the 64 screenshot-backed runs use verified opening excerpts with partial text coverage. The 98 documented mention overrides record product identification or absence established from the underlying capture. The following totals use the final scores.
 
 | Target and metric | Yes | No | Completed unknown | Scorable | Rate |
 |---|---:|---:|---:|---:|---:|
-| ConvoRecs citation | 0 | 22 | 50 | 22 | 0.000000 |
-| Arbiter citation | 0 | 22 | 50 | 22 | 0.000000 |
+| ConvoRecs citation | 15 | 20 | 37 | 35 | 0.428571 |
+| Arbiter citation | 3 | 21 | 48 | 24 | 0.125000 |
 | ConvoRecs mention | 20 | 39 | 13 | 59 | 0.338983 |
 | Arbiter mention | 17 | 42 | 13 | 59 | 0.288136 |
-| ConvoRecs official link | 0 | 22 | 50 | 22 | 0.000000 |
-| Arbiter official link | 0 | 22 | 50 | 22 | 0.000000 |
+| ConvoRecs official link | 15 | 20 | 37 | 35 | 0.428571 |
+| Arbiter official link | 3 | 21 | 48 | 24 | 0.125000 |
 
-Only 22 runs had sufficient link evidence for a negative. Many original source chips hid the destination. Eighteen visible external action links were logged, and later follow-up lists were excluded. The other 50 runs remain unknown for both targets' citation and official-link metrics.
+The preparation found 166 distinct run-and-source-URL records across 40 saved document tabs, alongside 18 visible external action links. For example, the Gemini C2 round 2 and Perplexity C1 round 1 tabs both list the ConvoRecs and Arbiter websites. Each earns one citation and one official-link hit per target under rules version 2. Citation and official-link coverage remains unknown for 37 ConvoRecs scores and 48 Arbiter scores.
 
 Of the previously flagged cells, ChatGPT A1 round 1 still lacks an original, Gemini A1 round 2 lacks a verified ending, Gemini C1 round 2 supports positive mentions despite its uncertain ending, and Copilot T2 round 3 has obscured content. Perplexity T1 round 1 and T2 rounds 1 and 3 also have obscured passages. Preserve known personalization and wording variations in the notes and provenance. Exact prompt submissions and run timestamps remain unverified throughout. Recover verified prompt wording before using these historical rows in a matched comparison. Production deployment evidence is outstanding, so the real fix log is header-only and the earliest rerun time is unknown.
 
