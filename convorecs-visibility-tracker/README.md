@@ -17,11 +17,13 @@ To see the same observed responses without a collection plan, run:
 python3 tracker.py --config panel.json --runs examples/runs.csv --links examples/links.csv --overrides examples/overrides.csv --fixes examples/fixes.csv --period both --out reports/example-observed
 ```
 
-To reproduce the internship baseline from the private working files in this workspace, run:
+To reproduce the real Week 1 baseline from a fresh clone, run:
 
 ```sh
-python3 tracker.py --config panel.json --runs data/runs.csv --links data/links.csv --overrides data/overrides.csv --fixes data/fixes.csv --out reports/baseline
+python3 tracker.py --config panel.json --runs baseline/inputs/runs.csv --links baseline/inputs/links.csv --overrides baseline/inputs/overrides.csv --fixes baseline/inputs/fixes.csv --out reports/reproduced-baseline
 ```
+
+The prepared inputs are in `baseline/inputs/`. The checked-in snapshots are [results.csv](baseline/reports/results.csv) and [run_details.csv](baseline/reports/run_details.csv). Private evidence references were replaced by run IDs in the shared inputs.
 
 The default period is `baseline`. Select `rerun` for rerun summaries alone or `both` for summaries plus comparisons. Every command validates all supplied rows, including unselected periods. Success prints coverage and the three output paths. A validation or I/O error exits nonzero.
 
@@ -102,7 +104,7 @@ For each populated cell, use the tab as model and B, C or D as round 1, 2 or 3. 
 
 Under baseline rules version 2, each written HTTP(S) URL or hyperlink in the matching saved document tab counts as a `source` for that run. This includes link lists and follow-up text below a screenshot. A URL or source chip in the screenshot is optional. These citation scores measure sources documented for the run. Link coverage can remain partial when the evidence does not establish absence.
 
-The private historical preparation script, `python3 data/prepare_baseline.py`, extracts and deduplicates written URLs and hyperlink destinations per run. It writes the counted URLs and their tab references to `data/provenance.csv` and records the URLs as sources in `data/links.csv`. Run it before the baseline command when rebuilding the historical inputs. The script preserves an existing fix log.
+The private historical preparation script, `python3 data/prepare_baseline.py`, extracts and deduplicates written URLs and hyperlink destinations per run. It writes the counted URLs and their tab references to `data/provenance.csv` and records the URLs as sources in `data/links.csv`. Use it to rebuild the private working inputs from the original evidence. The checked-in inputs can be scored directly. The script preserves an existing fix log.
 
 All 72 cells represent completed runs, 18 per model. Original screenshots were available for 64 runs across 23 linked documents. Eight ChatGPT runs had summaries only. In the private CSV, the 64 screenshot-backed runs use verified opening excerpts with partial text coverage. The 98 documented mention overrides record product identification or absence established from the underlying capture. The following totals use the final scores.
 
@@ -123,7 +125,7 @@ Of the previously flagged cells, ChatGPT A1 round 1 still lacks an original, Gem
 
 `tracker.py` provides the CLI, `tracker_io.py` validates files and publishes reports, `scoring.py` evaluates individual runs, and `reporting.py` computes coverage, comparisons and timing. `panel.json` holds study metadata. The five CSVs in `examples/` contain synthetic data. `tests/test_tracker.py` covers scoring, validation, arbitrary labels, sparse and large panels, report reproducibility, timing boundaries and publication failures.
 
-Keep original answers, screenshots, source URLs, real working CSVs, overrides and deployment evidence in private storage. The local `data/provenance.csv` connects the working rows to their sources. The project's `.gitignore` excludes `data/`, generated `reports/`, Python caches and virtual environments. Run details and reports can contain private source references.
+Keep original answers, screenshots, source URLs, real working CSVs, overrides and deployment evidence in private storage. The local `data/provenance.csv` connects the working rows to their sources. The project's `.gitignore` excludes the private `data/` directory, generated `reports/`, Python caches and virtual environments. The shared inputs and report snapshots are tracked separately under `baseline/`. Run details and reports can contain private source references.
 
 The tracker streams CSVs and keeps its indexes, joins and aggregates in temporary SQLite files. Budget disk space for the inputs, indexes, staged outputs and copies of prior reports. Runtime grows with observations, links, groups and comparison issues. The largest individual field and the evidence for one run must fit in memory and within the platform's CSV/SQLite limits. There is no configured dataset row or byte cap. Use extended timezone-aware timestamps with a T separator, minutes, optional seconds and up to six fractional digits, ending in Z or a signed HH:MM offset. Output timestamps use UTC microseconds. A fix date alone retains day precision.
 

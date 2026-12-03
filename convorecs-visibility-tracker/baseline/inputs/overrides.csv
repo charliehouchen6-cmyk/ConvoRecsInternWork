@@ -1,0 +1,99 @@
+period,model,prompt_id,round,target,metric,value,reason
+baseline,ChatGPT,C2,2,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,ChatGPT,C2,3,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,ChatGPT,A1,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,A1,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,A1,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,A1,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,A2,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,A2,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,A2,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,A2,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,T1,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,T1,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,T1,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,T1,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,T2,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,T2,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,T2,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,ChatGPT,T2,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,C1,1,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Perplexity,C1,2,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Perplexity,C1,3,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Perplexity,C2,1,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Perplexity,C2,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,C2,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A1,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A1,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A1,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A1,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A1,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A1,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A2,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A2,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A2,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A2,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A2,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,A2,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,T1,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,T1,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,T1,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,T1,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,T2,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Perplexity,T2,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,C1,1,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Gemini,C1,2,arbiter,mention,yes,Positive verified in partial capture: Arbiter is explicitly described as an agentic job-search recommender with four career-fit tiers. Ending remains unconfirmed.
+baseline,Gemini,C1,3,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Gemini,C2,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,C2,2,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Gemini,C2,3,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Gemini,A1,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,A1,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,A1,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,A1,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,A2,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,A2,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,A2,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,A2,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,A2,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,A2,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T1,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T1,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T1,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T1,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T1,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T1,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T2,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T2,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T2,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T2,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T2,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Gemini,T2,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,C1,1,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Copilot,C1,2,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Copilot,C1,3,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Copilot,C2,1,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Copilot,C2,2,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Copilot,C2,3,arbiter,mention,yes,Product identity verified: named Arbiter is described as the company career/job assessment product.
+baseline,Copilot,A1,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A1,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A1,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A1,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A1,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A1,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A2,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A2,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A2,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A2,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A2,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,A2,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T1,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T1,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T1,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T1,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T1,3,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T1,3,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T2,1,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T2,1,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T2,2,convorecs,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
+baseline,Copilot,T2,2,arbiter,mention,no,Complete original answer body visually reviewed from beginning through ending; no whole-name reference to this target. CSV intentionally retains only an opening excerpt.
