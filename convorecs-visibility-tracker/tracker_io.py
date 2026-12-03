@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from readable_report import write_html_report
 from scoring import TARGETS, METRICS, score_run
 
 HEADERS = {
@@ -24,7 +25,8 @@ KEY = ('period', 'model', 'prompt_id', 'round')
 RESULT_HEADERS = 'panel_id,rules_version,row_type,period,scope,model,category,target,metric,recorded,completed,failed,unavailable,expected,missing,yes,no,completed_unknown,scorable,rate,candidate_pairs,expected_pairs,eligible_pairs,baseline_yes,rerun_yes,baseline_rate,rerun_rate,change_percentage_points,early_pairs,unverified_timing_pairs,within_window_pairs,comparison_timing_status'.split(',')
 DETAIL_HEADERS = 'panel_id,rules_version,period,model,prompt_id,round,category,prompt_text,run_at,status,text_coverage,link_coverage,evidence_ref,settings_notes,rerun_timing_status,needs_review,review_codes,review_details_json'.split(',') + [f'{t}_{m}_{suffix}' for t in TARGETS for m in METRICS for suffix in ('automatic', 'final', 'reason', 'override_reason')]
 DEPLOY_HEADERS = 'panel_id,rules_version,row_type,fix_id,affected_url,description,fix_status,go_live_at,evidence_ref,live_fixes,pending_fixes,unknown_fixes,date_only_live_fixes,latest_timestamped_go_live_at,earliest_qualifying_rerun_at,timing_status'.split(',')
-REPORTS = ('results.csv', 'run_details.csv', 'deployment_status.csv')
+CSV_REPORTS = ('results.csv', 'run_details.csv', 'deployment_status.csv')
+REPORTS = (*CSV_REPORTS, 'report.html')
 
 
 class ValidationError(ValueError):
@@ -226,12 +228,13 @@ def write_reports(db, config, out, rows):
     # existing named reports for rollback if a later replacement fails.
     with tempfile.TemporaryDirectory(prefix='.tracker-stage-', dir=out) as temporary:
         stage = Path(temporary)
-        for name, headers, iterator in zip(REPORTS, (RESULT_HEADERS, DETAIL_HEADERS, DEPLOY_HEADERS), rows):
+        for name, headers, iterator in zip(CSV_REPORTS, (RESULT_HEADERS, DETAIL_HEADERS, DEPLOY_HEADERS), rows):
             with (stage / name).open('w', encoding='utf-8', newline='') as stream:
                 writer = csv.DictWriter(stream, fieldnames=headers, lineterminator='\n')
                 writer.writeheader()
                 for row in iterator:
                     writer.writerow({'panel_id': config['panel_id'], 'rules_version': config['rules_version'], **row})
+        write_html_report(stage)
         existing = set()
         for name in REPORTS:
             destination = out / name

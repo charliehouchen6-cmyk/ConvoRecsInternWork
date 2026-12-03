@@ -1,6 +1,6 @@
 # ConvoRecs AI Visibility Tracker
 
-Use this tracker to measure how often assistants mention ConvoRecs or Arbiter and how often a run documents a link to either official site. The team collects the answers and links. The tracker runs offline, validates the records, scores each target separately, and writes three CSV reports.
+Use this tracker to measure how often assistants mention ConvoRecs or Arbiter and how often a run documents a link to either official site. The team collects the answers and links. The tracker runs offline, validates the records, scores each target separately, and writes a web report and three CSV exports.
 
 ## Run the Week 1 baseline
 
@@ -14,7 +14,9 @@ A successful run prints **72 recorded, 72 completed** and the paths to the repor
 
 ## Read the output
 
-Open the CSVs in the folder named by `--out`. Running the command again replaces the three reports there.
+Open `report.html` in your browser from the folder named by `--out`. For Week 1, open `reports/reproduced-baseline/report.html`. The summary shows rates and scorable counts by assistant and target. Search by assistant or prompt ID, or select **Needs review** to find flagged runs. Expand a run to see its scores and reasons. The deployment section shows the earliest qualifying rerun when available. The report links to all three CSV exports.
+
+Running the command again refreshes all four files in the output folder.
 
 | File | What to look for |
 |---|---|

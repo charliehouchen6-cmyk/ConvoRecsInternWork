@@ -2,6 +2,8 @@
 
 Measure how often a first-turn assistant answer cites an official site, mentions ConvoRecs or Arbiter, or links to either target. Each answer contributes at most one hit per target and metric. Start with the citation rate in `results.csv` and read its denominator alongside it.
 
+[User guide](USER_GUIDE.md)
+
 ## Run it locally
 
 Use Python 3.11 or newer with the standard library. From the directory containing `tracker.py`, run the synthetic example and tests. On Windows substitute `py -3` for `python3`, or use `python` if it points to a supported version.
@@ -25,9 +27,11 @@ python3 tracker.py --config panel.json --runs baseline/inputs/runs.csv --links b
 
 The prepared inputs are in `baseline/inputs/`. The checked-in snapshots are [results.csv](baseline/reports/results.csv) and [run_details.csv](baseline/reports/run_details.csv). Private evidence references were replaced by run IDs in the shared inputs.
 
-The default period is `baseline`. Select `rerun` for rerun summaries alone or `both` for summaries plus comparisons. Every command validates all supplied rows, including unselected periods. Success prints coverage and the three output paths. A validation or I/O error exits nonzero.
+The default period is `baseline`. Select `rerun` for rerun summaries alone or `both` for summaries plus comparisons. Every command validates all supplied rows, including unselected periods. Success prints coverage and the report and CSV paths. A validation or I/O error exits nonzero.
 
 ## Read the reports
+
+Open `report.html` in the output folder for the readable summary, searchable run details, and deployment status. Links in the report open the full CSV exports.
 
 Import the CSVs as UTF-8 into Excel or Google Sheets. Preserve identifiers such as prompt IDs as text. Apply a filter to the header row.
 
@@ -129,4 +133,4 @@ Keep original answers, screenshots, source URLs, real working CSVs, overrides an
 
 The tracker streams CSVs and keeps its indexes, joins and aggregates in temporary SQLite files. Budget disk space for the inputs, indexes, staged outputs and copies of prior reports. Runtime grows with observations, links, groups and comparison issues. The largest individual field and the evidence for one run must fit in memory and within the platform's CSV/SQLite limits. There is no configured dataset row or byte cap. Use extended timezone-aware timestamps with a T separator, minutes, optional seconds and up to six fractional digits, ending in Z or a signed HH:MM offset. Output timestamps use UTC microseconds. A fix date alone retains day precision.
 
-Use a dedicated output directory and one writer at a time. Successful runs replace only the three report CSVs. Validation and generation finish before publication, and caught replacement errors trigger rollback. A power loss during the three separate replacements can leave a mixed set. Re-running the same command regenerates all three deterministically. Verification was performed locally on macOS.
+Use a dedicated output directory and one writer at a time. Successful runs replace the HTML report and three CSV exports. Validation and generation finish before publication, and caught replacement errors trigger rollback. A power loss during the four separate replacements can leave a mixed set. Re-running the same command regenerates the reports deterministically. Verification was performed locally on macOS.

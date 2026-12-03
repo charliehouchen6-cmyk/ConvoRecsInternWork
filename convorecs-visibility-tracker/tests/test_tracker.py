@@ -90,7 +90,7 @@ class IntegrationTests(unittest.TestCase):
         return [r for r in self.read(kind, True) if all(r[k] == str(v) for k,v in where.items())]
 
     def snapshot(self):
-        return {p.name:p.read_bytes() for p in self.out.glob('*.csv')}
+        return {p.name:p.read_bytes() for p in self.out.iterdir() if p.name in tracker_io.REPORTS}
 
     def test_example_hand_counts_and_determinism(self):
         self.assertEqual(self.invoke(),0,self.stderr.getvalue())
@@ -108,6 +108,17 @@ class IntegrationTests(unittest.TestCase):
         original=self.snapshot();(self.out/'keep.txt').write_text('untouched')
         self.assertEqual(self.invoke(),0);self.assertEqual(self.snapshot(),original)
         self.assertEqual((self.out/'keep.txt').read_text(),'untouched')
+
+    def test_readable_report_displays_scores_and_escapes_input(self):
+        self.write('runs', [record(model='<sample>', answer_text='ConvoRecs')])
+        self.write('links', [])
+        self.write('overrides', [])
+        self.assertEqual(self.invoke(period='baseline', plan=False, fixes=False), 0, self.stderr.getvalue())
+        report = (self.out / 'report.html').read_text(encoding='utf-8')
+        self.assertIn('1/1 (100.0%) · 0 unknown', report)
+        self.assertIn('&lt;sample&gt;', report)
+        self.assertNotIn('<sample>', report)
+        self.assertIn('Earliest qualifying rerun</b> · Unconfirmed', report)
 
     def test_observed_only_baseline_and_empty_period(self):
         self.assertEqual(self.invoke(period='baseline',plan=False,fixes=False),0)
@@ -242,7 +253,7 @@ class IntegrationTests(unittest.TestCase):
         def replace(src,dst):
             nonlocal count
             count+=1
-            if count==2:raise OSError('synthetic publication failure')
+            if count==len(tracker_io.REPORTS):raise OSError('synthetic publication failure')
             return original(src,dst)
         with patch('tracker_io.os.replace',side_effect=replace):
             self.assertEqual(self.invoke(),1)
