@@ -20,6 +20,7 @@ Running the command again refreshes all four files in the output folder.
 
 | File | What to look for |
 |---|---|
+| `report.html` | Main browser report. Shows rates by assistant and target, searchable run details, deployment status, and links to all three CSV exports. |
 | `results.csv` | Filter to `row_type=visibility`, `scope=total`, and `metric=citation` for the headline result. Read `yes`, `scorable`, `rate`, and `completed_unknown` together. Use `scope=model` for individual assistants. |
 | `run_details.csv` | One row per run or planned slot. Filter `needs_review=yes` to see the evidence reference, automatic and final scores, reasons, and any overrides. |
 | `deployment_status.csv` | Lists the status of recorded fixes and the earliest qualifying rerun time, when known. |
